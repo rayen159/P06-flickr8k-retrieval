@@ -1,4 +1,4 @@
-# Report section — Inverted index and Boolean retrieval (person B)
+# Inverted index and Boolean retrieval
 
 ## 1. Objective
 
@@ -17,7 +17,7 @@ question *which of them is the best match?* to the vector model.
   the query vectors do not live in the same vocabulary. This is the single most important interface
   decision of the project.
 - **Corpus**: 8,092 photos, one row per photo, no duplicate `image_id` and no missing values
-  (verified — a guard cell merges rows if A's file ever ships one row per caption instead).
+  (verified by a guard cell that merges rows if the corpus ever ships one row per caption).
 
 ## 3. Index construction
 
@@ -140,7 +140,7 @@ a wrong sense would add noise instead.
 
 ## 7. Reproducibility
 
-`preprocess(text, 'stem')` shared with A and C; `VARIANT='stem'`; seed 42 (A's split);
+`preprocess(text, 'stem')` shared with the preprocessing and TF-IDF blocks; `VARIANT='stem'`; seed 42;
 dataset `Flickr8k.token.txt`, download date 26/11/2026; notebook `notebooks/B_index_boolean.ipynb`
 runs top-to-bottom with *Run all* (verified locally and in Google Colab); outputs
 `outputs/index.json` and `outputs/boolean_results.csv`.

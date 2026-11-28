@@ -1,8 +1,6 @@
 # Theory Q3 — Boolean model and postings lists (4 points)
 
-**Role B — to be written on paper / pasted in the theory document**
-
-## Assumptions (state these first, they earn marks)
+## Assumptions
 
 - The corpus is the toy corpus of the exercise: **U = {D1, D2, D3, D4, D5}**, N = 5.
 - Each document is represented by its **normalized terms**: lowercased, Unicode-normalized (NFKC),
@@ -100,7 +98,7 @@ Combining the three operators for the full query:
                               = {D1, D4}
 ```
 
-**Note for the report / viva:** if we also add the singular form
+If the singular form is also added,
 `(children ∪ child) ∩ outdoor`, the result is unchanged here because `P(child) = ∅` in this toy
 corpus. On the real Flickr8k corpus the same union changes the answer a lot (14 → 31 photos),
 because there `child` and `children` are each used by different captions.
